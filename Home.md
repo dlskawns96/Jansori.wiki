@@ -18,7 +18,7 @@ This will remind and give notice you about Weather, Calendar, Public transportat
 + Public transportation : Tell you when to go out by calculating the arrival time of public transportation.
 + Timetable : Tell you before class start, other notification will stop during class.
 + To-do list : you can make your own to-do list and we will tell your dead line. 
-+ Nagging : Not unpleasant to hear but essential. You can adjust nagging level.
++ Nagging : Unpleasant to hear but essential. You can adjust nagging level.
 
 ## Timeline
 - Done 
