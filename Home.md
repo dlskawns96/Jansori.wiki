@@ -24,12 +24,12 @@ This will remind and give notice you about Weather, Calendar, Public transportat
 - Done 
     + 2020.04.18 : First meeting, get ideas for this project.
     + 2020.04.22 : Made concrete plan for the project and schedule.
-
-- Future Plans
     + ~ 2020.05.02 Make fundamental UI and function
     + ~ 2020.05.09 Make alarm functions
     + ~ 2020.05.16 Check alarm functions, make nagging list and function to adjust it
     + ~ 2020.05.23 Work with weather api, make weather alarm list
+
+- Future Plans
     + ~ 2020.05.30 Take user's class timetable, make alarm stop and sleep time recommendation
     + ~ 2020.06.06 Combine functions and make public transportation alarm
     + ~ 2020.06.13 Combine others and public transportation alarm, make calendar interlock
