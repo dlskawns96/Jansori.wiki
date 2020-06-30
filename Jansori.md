@@ -4,7 +4,7 @@
 
 ## Description
 Notify you about various information for life.  
-This will remind and give notice you about Weather, Calendar, Public transportation, To-do list  
+This will remind and give notice you about Weather, Calendar, Public transportation
 
 ## Team member
 + 김동재 / kdjm1ru@naver.com
@@ -21,6 +21,11 @@ This will remind and give notice you about Weather, Calendar, Public transportat
 + Calendar : It works with your calendar app and tell your schedule everyday.
 + Public transportation : Tell you when to go out by calculating the arrival time of public transportation.
 + Timetable : Tell you before class start, other notification will stop during class.
+
+## What's Different?
++ Combine useful information for life
++ Notice you about weather, transportation information automatically
++ You can ready to go out with only our app 
 
 ## Achievement
 + Made concrete plan for the project and schedule.
