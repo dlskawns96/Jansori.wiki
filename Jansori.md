@@ -23,15 +23,15 @@ This will remind and give notice you about Weather, Calendar, Public transportat
 + Timetable : Tell you before class start, other notification will stop during class.
 
 ## Achievement
-    + Made concrete plan for the project and schedule.
-    + Make fundamental UI and function
-    + Make alarm functions
-    + Check alarm functions, make nagging list and function to adjust it
-    + Work with weather api, make weather alarm list
-    + Take user's class timetable, make alarm stop and sleep time recommendation
-    + Combine functions and make public transportation alarm
-    + Combine others and public transportation alarm, make calendar interlock
-    + Combine whole functions and test 
++ Made concrete plan for the project and schedule.
++ Make fundamental UI and function
++ Make alarm functions
++ Check alarm functions, make nagging list and function to adjust it
++ Work with weather api, make weather alarm list
++ Take user's class timetable, make alarm stop and sleep time recommendation
++ Combine functions and make public transportation alarm
++ Combine others and public transportation alarm, make calendar interlock
++ Combine whole functions and test 
 
 ## Demo Video
 > https://youtu.be/8X0_UyCTTdU
