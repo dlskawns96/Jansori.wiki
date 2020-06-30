@@ -12,16 +12,17 @@ This will remind and give notice you about Weather, Calendar, Public transportat
 + 이남준 / dlskawns96@gmail.com
 + 안기주 / wn7257@naver.com
 
+## Required Authorizations
++ Location : You can get wheather information with your current location
++ Internet : Our server send alarms to you via server
+
 ## Contents
 + Weather alert : Tell you the weather before you go out.
 + Calendar : It works with your calendar app and tell your schedule everyday.
 + Public transportation : Tell you when to go out by calculating the arrival time of public transportation.
 + Timetable : Tell you before class start, other notification will stop during class.
-+ To-do list : you can make your own to-do list and we will tell your dead line. 
-+ Nagging : Unpleasant to hear but essential. You can adjust nagging level.
 
 ## Achievement
-    + First meeting, get ideas for this project.
     + Made concrete plan for the project and schedule.
     + Make fundamental UI and function
     + Make alarm functions
